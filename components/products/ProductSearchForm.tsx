@@ -1,13 +1,9 @@
 "use client"
-
 import { SearchSchema } from "@/schema"
 import { toast } from "react-toastify"
 import { redirect } from "next/navigation"
-import { useRouter } from "next/navigation"
 
 export default function ProductSearchForm(){
-
-    const router = useRouter()
 
     const handleSearchForm = (formData: FormData) =>{
         const data = {

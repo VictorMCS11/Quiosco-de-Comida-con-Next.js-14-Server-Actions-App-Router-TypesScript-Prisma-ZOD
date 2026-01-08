@@ -5,7 +5,7 @@ import { useState } from "react"
 import Image from "next/image"
 import { getImagePath } from "@/utils"
 
-export default function ImageUpload({image}: {image: string | undefined}){
+export default function ImageUpload({image}: {image: string | undefined |  null}){
 
     const [imageUrl, setImageUrl] = useState<string>('')
 
@@ -63,7 +63,7 @@ export default function ImageUpload({image}: {image: string | undefined}){
                     <input 
                         type="hidden"
                         name="image"
-                        defaultValue={imageUrl ? imageUrl : image}
+                        defaultValue={imageUrl ? imageUrl : image || ''}
                     />
                 </>
             )}

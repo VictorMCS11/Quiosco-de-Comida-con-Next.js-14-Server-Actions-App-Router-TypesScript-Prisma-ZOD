@@ -4,7 +4,6 @@ import ProductDetails from "./ProductDetails"
 import { useMemo } from "react"
 import { formatCurrency } from "@/utils"
 import { createOrder } from "../../actions/create-order-action"
-import { OrderSchema } from "@/schema"
 import { toast } from "react-toastify"
 
 export default function OrderSummary(){
