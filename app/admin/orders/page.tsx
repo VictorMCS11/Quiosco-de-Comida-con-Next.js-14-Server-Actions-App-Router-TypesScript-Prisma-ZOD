@@ -30,5 +30,5 @@ export default function OrdersPage() {
             ): (<p className="text-center"></p>)}
         </>
     )
-    
+
 }

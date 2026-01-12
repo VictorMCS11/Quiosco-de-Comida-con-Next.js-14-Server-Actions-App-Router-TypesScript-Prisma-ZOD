@@ -6,7 +6,7 @@ import LatestOrderItem from "components/order/LatestOrderItem";
 
 export default function OrdersPage(){
 
-    const url = '/admin/orders/api'
+    const url = '/orders/api'
     const fetcher = () => fetch(url).then(res => res.json()).then(data => data)
     const { data, isLoading } = useSWR<OrderWithProducts[]>(url, fetcher, {
         refreshInterval: 10000,
@@ -28,7 +28,7 @@ export default function OrdersPage(){
                         />
                     ))}
                 </div>
-            ) : <p></p>}
+            ) : <p>No hay ordenes listas</p>}
         </>
     )
 }

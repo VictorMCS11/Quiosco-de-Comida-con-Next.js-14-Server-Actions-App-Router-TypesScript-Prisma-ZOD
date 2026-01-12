@@ -4,11 +4,9 @@ export const dynamic = 'force-dynamic'
 
 export async function GET(){
     const orders = await prisma.order.findMany({
-        take: 5,
+        // take: 5,
         where: {
-            orderReadyAt: {
-                not: null
-            }
+            status: true
         },
         orderBy: {
             orderReadyAt: 'desc'
